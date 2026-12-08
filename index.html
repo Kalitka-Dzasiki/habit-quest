@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Habit Quest – gamified habit tracker</title>
+<meta name="description" content="Habit Quest: a gamified habit tracker. Complete habits, dailies and to-dos to earn XP and gold and defeat bosses.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <section class="top">
+    <div class="panel" id="heroPanel"></div>
+    <div class="panel" id="questPanel"></div>
+  </section>
+  <nav class="tabs" role="tablist" id="tabs"></nav>
+  <section class="cols" id="cols" data-tab="habits"></section>
+  <section class="panel">
+    <div class="col-head"><h2 style="font-size:18px">Quest log</h2><span>latest events</span></div>
+    <div class="log" id="log"></div>
+  </section>
+  <div class="foot">
+    <span>Every day at midnight, unfinished dailies damage your health and the boss strikes back.</span>
+    <button class="ghost" id="resetBtn" type="button">Start over</button>
+  </div>
+</div>
+<div id="modal" class="overlay" hidden><div class="dialog" id="dialog" role="dialog" aria-modal="true"></div></div>
+<div id="fx"></div>
+<script src="app.js"></script>
+</body>
+</html>
