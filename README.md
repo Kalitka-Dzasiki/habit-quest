@@ -1,5 +1,10 @@
 # Habit Quest
 
+[![Live demo](https://img.shields.io/badge/Live_demo-open-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://kalitka-dzasiki.github.io/habit-quest/)
+![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![No backend](https://img.shields.io/badge/Backend-none-8a2be2?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
+
 A gamified habit tracker inspired by Habitica. Good habits, daily tasks and to-dos earn XP and gold and damage a boss. Skipping dailies costs health.
 
 **Live demo:** https://kalitka-dzasiki.github.io/habit-quest/
